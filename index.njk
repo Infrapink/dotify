@@ -2,74 +2,21 @@
 layout: layout.njk
 title: My Playlists
 ---
-    <div class="column is-4">
-      <section class="card has-text-centered">
-	<header class="card-header">
-	  <p class="card-header-title is-size-4 is-centered">Chill</p>
-	</header>
-	<div class="card-image">
-	  <figure class="image">
-	    <img src="https://images.unsplash.com/photo-1520809227329-2f94844a9635" alt="A person reading a thick book with a cup of tea while wrapped in a comfy blanket">
-	  </figure>
-	</div>
-	<article class="card-content">
-	  <p>Music to chill out to</p>
-	</article>
-	<footer class="card-footer">
-	  <button class="card-footer-item button has-background-grey-lighter">Play</button>
-	  <a href="/chill-playlist" class="card-footer-item button has-background-grey-lighter">Open</a>
-	  <button class="card-footer-item button has-background-grey-lighter">Remove</button>
-	</footer>
-      </section>
-    </div>
-    <div class="column is-4">
-      <section class="card has-text-centered">
-	<header class="card-header">
-	  <p class="card-header-title is-size-4 is-centered">Focus</p>
-	</header>
-	<div class="card-image">
-	  <figure class="image">
-	    <img src="https://images.unsplash.com/photo-1453728013993-6d66e9c9123a" alt="A person... looking at the valley between two mountains... with a circular... thing... I'm honestly not certain what's going on here">
-	  </figure>
-	</div>
-	<article class="card-content">
-	  <p>Music to focus the mind</p>
-	</article>
-	<footer class="card-footer">
-	  <button class="card-footer-item button has-background-grey-lighter">Play</button>
-	  <a href="/focus-playlist" class="card-footer-item button has-background-grey-lighter">Open</a>
-	  <button class="card-footer-item button has-background-grey-lighter">Remove</button>
-	</footer>
-      </section>
-    </div>
-    <div class="column is-4">
-      <section class="card has-text-centered">
-	<header class="card-header">
-	  <p class="card-header-title is-size-4 is-centered">Let off steam</p>
-	</header>
-	<div class="card-image">
-	  <figure class="image">
-	    <img src="https://images.unsplash.com/photo-1625159510807-03f1d1b52bff" alt="A guitar">
-	  </figure>
-	</div>
-	<article class="card-content">
-	  <p>Music for one of those days</p>
-	</article>
-	<footer class="card-footer">
-	  <button class="card-footer-item button has-background-grey-lighter">Play</button>
-	  <a href="/let-off-steam-playlist" class="card-footer-item button has-background-grey-lighter">Open</a>
-	  <button class="card-footer-item button has-background-grey-lighter">Remove</button>
-	</footer>
-      </section>
-    </div>
-  </main>
-  <footer class="footer has-background-black has-text-white">
-    <div class="container">
-      <div class="content has-text-centered">
-	<p><img class="image is-16x16 is-inline" src="/images/logo-white.png" alt="dotify" /> Dotify: Your Music</p>
-      </div>
-    </div>
-  </footer>
-  <p>Getting started</p>
-</body>
-</html>
+
+{% set playlistTitle = "Chill" %}
+{% set playlistImage = "https://images.unsplash.com/photo-1520809227329-2f94844a9635" %}
+{% set playlistAlt = "A person reading a big hardback book while holding a cup of tea and snuggling under a blanket" %}
+{% set playlistPath = "/chill-playlist" %}
+{% include "playlist-card-component.njk" %}
+
+{% set playlistTitle = "Focus" %}
+{% set playlistImage = "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a" %}
+{% set playlistAlt = "A person... looking at the valley between two mountains... with a circular... thing... I'm honestly not certain what's going on here" %}
+{% set playlistPath = "/focus-playlist" %}
+{% include "playlist-card-component.njk" %}
+
+{% set playlistTitle = "Let off steam" %}
+{% set playlistImage = "https://images.unsplash.com/photo-1625159510807-03f1d1b52bff" %}
+{% set playlistAlt = "A guitar" %}
+{% set playlistPath = "/let-off-steam-playlist" %}
+{% include "playlist-card-component.njk" %}
