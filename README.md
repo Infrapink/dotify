@@ -36,5 +36,3 @@ Hot reloading is enabled, so any changes you make to your files will be reflecte
 ## Technologies
 * [Eleventy](https://www.11ty.dev/)
 * [Bulma](https://bulma.io/)
-
-testing readme
