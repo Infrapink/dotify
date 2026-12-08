@@ -1,22 +1,26 @@
 ---
 layout: layout.njk
 title: My Playlists
+script: /js/pages/index.js
 ---
 
 {% set playlistTitle = "Chill" %}
 {% set playlistImage = "https://images.unsplash.com/photo-1520809227329-2f94844a9635" %}
 {% set playlistAlt = "A person reading a big hardback book while holding a cup of tea and snuggling under a blanket" %}
 {% set playlistPath = "/chill-playlist" %}
+{% set playlistID = "chill" %}
 {% include "playlist-card-component.njk" %}
 
 {% set playlistTitle = "Focus" %}
 {% set playlistImage = "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a" %}
 {% set playlistAlt = "A person... looking at the valley between two mountains... with a circular... thing... I'm honestly not certain what's going on here" %}
 {% set playlistPath = "/focus-playlist" %}
+{% set playlistID = "focus" %}
 {% include "playlist-card-component.njk" %}
 
 {% set playlistTitle = "Let off steam" %}
 {% set playlistImage = "https://images.unsplash.com/photo-1625159510807-03f1d1b52bff" %}
 {% set playlistAlt = "A guitar" %}
 {% set playlistPath = "/let-off-steam-playlist" %}
+{% set PlaylistID = "let-off-steam" %}
 {% include "playlist-card-component.njk" %}
